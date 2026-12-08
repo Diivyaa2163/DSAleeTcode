@@ -36,6 +36,7 @@ DSA practice from leetcode
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Diivyaa2163/DSALeetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1572-matrix-diagonal-sum](https://github.com/Diivyaa2163/DSALeetcode/tree/master/1572-matrix-diagonal-sum) |
 | [1929-concatenation-of-array](https://github.com/Diivyaa2163/DSALeetcode/tree/master/1929-concatenation-of-array) |
+| [2256-minimum-average-difference](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/2256-minimum-average-difference) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Diivyaa2163/DSALeetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/Diivyaa2163/DSALeetcode/tree/master/2470-number-of-subarrays-with-lcm-equal-to-k) |
 | [2643-row-with-maximum-ones](https://github.com/Diivyaa2163/DSALeetcode/tree/master/2643-row-with-maximum-ones) |
@@ -191,6 +192,7 @@ DSA practice from leetcode
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0238-product-of-array-except-self) |
 | [0410-split-array-largest-sum](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0410-split-array-largest-sum) |
+| [2256-minimum-average-difference](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/2256-minimum-average-difference) |
 ## Binary Search
 |  |
 | ------- |
