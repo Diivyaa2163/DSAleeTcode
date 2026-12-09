@@ -1,6 +1,8 @@
 class Solution {
 public:
     bool matchReplacement(string s, string sub, vector<vector<char>>& mappings) {
+        // TIME COMPLEXITY: O(m.n)
+        // SPACE COMPLEXITY: O(M), M = number of characters in mapping
         int m = s.length();
         int n = sub.length();
 
