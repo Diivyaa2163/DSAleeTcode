@@ -37,6 +37,7 @@ DSA practice from leetcode
 | [1572-matrix-diagonal-sum](https://github.com/Diivyaa2163/DSALeetcode/tree/master/1572-matrix-diagonal-sum) |
 | [1929-concatenation-of-array](https://github.com/Diivyaa2163/DSALeetcode/tree/master/1929-concatenation-of-array) |
 | [2256-minimum-average-difference](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Diivyaa2163/DSALeetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/Diivyaa2163/DSALeetcode/tree/master/2470-number-of-subarrays-with-lcm-equal-to-k) |
@@ -59,6 +60,7 @@ DSA practice from leetcode
 | [0169-majority-element](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0229-majority-element-ii) |
 | [0567-permutation-in-string](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0567-permutation-in-string) |
+| [2295-replace-elements-in-an-array](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/2301-match-substring-after-replacement) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Diivyaa2163/DSALeetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Diivyaa2163/DSALeetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -241,6 +243,7 @@ DSA practice from leetcode
 | [0258-add-digits](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0258-add-digits) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Diivyaa2163/DSALeetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1929-concatenation-of-array](https://github.com/Diivyaa2163/DSALeetcode/tree/master/1929-concatenation-of-array) |
+| [2295-replace-elements-in-an-array](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/2295-replace-elements-in-an-array) |
 ## Sliding Window
 |  |
 | ------- |
