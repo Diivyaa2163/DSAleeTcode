@@ -1,5 +1,7 @@
 class Solution {
     public boolean canMakeSubsequence(String s, String t) {
+        // Time Complexity : O(m + n)
+        // Space Complexity : O(n)
         int n = s.length();
         int m = t.length();
 
