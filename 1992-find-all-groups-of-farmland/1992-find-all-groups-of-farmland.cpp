@@ -1,6 +1,8 @@
 class Solution {
 public:
     vector<vector<int>> findFarmland(vector<vector<int>>& land) {
+        // Time Complexity : O(m*n)
+        // Space Complexity : O(1)
         int m = land.size();
         int n = land[0].size();
 
