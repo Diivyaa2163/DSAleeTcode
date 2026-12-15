@@ -1,5 +1,5 @@
 class Solution {
-public:
+public:  // (This can also be solved by the bfs and dfs)
     vector<vector<int>> findFarmland(vector<vector<int>>& land) {
         // Time Complexity : O(m*n)
         // Space Complexity : O(1)
