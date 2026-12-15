@@ -36,6 +36,7 @@ DSA practice from leetcode
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Diivyaa2163/DSALeetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1572-matrix-diagonal-sum](https://github.com/Diivyaa2163/DSALeetcode/tree/master/1572-matrix-diagonal-sum) |
 | [1929-concatenation-of-array](https://github.com/Diivyaa2163/DSALeetcode/tree/master/1929-concatenation-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2256-minimum-average-difference](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/2301-match-substring-after-replacement) |
@@ -314,6 +315,7 @@ DSA practice from leetcode
 | [0074-search-a-2d-matrix](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [1572-matrix-diagonal-sum](https://github.com/Diivyaa2163/DSALeetcode/tree/master/1572-matrix-diagonal-sum) |
+| [1992-find-all-groups-of-farmland](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2643-row-with-maximum-ones](https://github.com/Diivyaa2163/DSALeetcode/tree/master/2643-row-with-maximum-ones) |
 | [2965-find-missing-and-repeated-values](https://github.com/Diivyaa2163/DSALeetcode/tree/master/2965-find-missing-and-repeated-values) |
 | [3665-twisted-mirror-path-count](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/3665-twisted-mirror-path-count) |
@@ -322,6 +324,7 @@ DSA practice from leetcode
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0301-remove-invalid-parentheses) |
+| [1992-find-all-groups-of-farmland](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -381,4 +384,8 @@ DSA practice from leetcode
 |  |
 | ------- |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
