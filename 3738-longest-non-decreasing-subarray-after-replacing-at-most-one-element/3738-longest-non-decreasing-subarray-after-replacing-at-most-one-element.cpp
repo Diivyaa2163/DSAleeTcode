@@ -3,7 +3,7 @@ public:
     int longestSubarray(vector<int>& nums) {
         // Time Complexity : O(n)
         // Space Complexity : O(1)
-        
+
         int n = nums.size();
 
         int prevSubarrayLen = 0;
@@ -14,6 +14,9 @@ public:
         // {1, 2, 3}
         // i = 0
         // j = n-1
+        // len = 3
+        // len+1 = 4
+        
         while(i < n) {
             int j = i;
             while(j+1 < n && nums[j] <= nums[j+1]) 
