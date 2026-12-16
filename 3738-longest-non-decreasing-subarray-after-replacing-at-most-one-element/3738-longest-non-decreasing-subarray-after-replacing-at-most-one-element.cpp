@@ -1,6 +1,9 @@
 class Solution {
 public:
     int longestSubarray(vector<int>& nums) {
+        // Time Complexity : O(n)
+        // Space Complexity : O(1)
+        
         int n = nums.size();
 
         int prevSubarrayLen = 0;
