@@ -2,7 +2,7 @@ class Solution {
 public:
     int longestArithmetic(vector<int>& nums) {
         // Time Complexity : O(2n) == O(n)
-        // Space Complexity: O()
+        // Space Complexity: O(1)
 
         int n = nums.size();
         int result = 3;
