@@ -1,5 +1,5 @@
 class Solution {
-public:
+public: // Time Complexity : O(n2)      ;     Space Complexity : O(n)
     typedef long long ll;
     int n;
     ll memo[1001];
