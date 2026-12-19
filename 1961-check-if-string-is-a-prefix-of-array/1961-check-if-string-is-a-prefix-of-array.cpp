@@ -7,10 +7,10 @@ public:
         int n = s.length();
 
         int i = 0;
-
+// *CONCEPT* : String Comparision in C++ : length comparision occurs first, if length matches only then each character of string then get compare 
         for (string& word : words) {
             for (char ch : word) {
-                
+
                 if (i < n && ch == s[i]) {
                     i++;
                 }
