@@ -36,6 +36,7 @@ DSA practice from leetcode
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Diivyaa2163/DSALeetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1572-matrix-diagonal-sum](https://github.com/Diivyaa2163/DSALeetcode/tree/master/1572-matrix-diagonal-sum) |
 | [1929-concatenation-of-array](https://github.com/Diivyaa2163/DSALeetcode/tree/master/1929-concatenation-of-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2256-minimum-average-difference](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/2295-replace-elements-in-an-array) |
@@ -87,6 +88,7 @@ DSA practice from leetcode
 | [0344-reverse-string](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0567-permutation-in-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
 |  |
@@ -164,6 +166,7 @@ DSA practice from leetcode
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Diivyaa2163/DSALeetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Diivyaa2163/DSALeetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2301-match-substring-after-replacement](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/2301-match-substring-after-replacement) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/3983-subsequence-after-one-replacement) |
