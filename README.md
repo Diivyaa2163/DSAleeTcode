@@ -38,6 +38,7 @@ DSA practice from leetcode
 | [1929-concatenation-of-array](https://github.com/Diivyaa2163/DSALeetcode/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/1992-find-all-groups-of-farmland) |
+| [2104-sum-of-subarray-ranges](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/2301-match-substring-after-replacement) |
@@ -254,6 +255,7 @@ DSA practice from leetcode
 | [1021-remove-outermost-parentheses](https://github.com/Diivyaa2163/DSALeetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Diivyaa2163/DSALeetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Diivyaa2163/DSALeetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [2104-sum-of-subarray-ranges](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/2104-sum-of-subarray-ranges) |
 ## Simulation
 |  |
 | ------- |
@@ -402,4 +404,8 @@ DSA practice from leetcode
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
