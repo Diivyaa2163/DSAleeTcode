@@ -1,20 +1,21 @@
-// class Solution {
-// public:
-//     long long subArrayRanges(vector<int>& nums) {
-        //T.C : O(n^2)
-        //S.C : O(1)
 class Solution {
 public:
+        //T.C : O(n^2)
+        //S.C : O(1)
 
     //Next smaller to left (index), -1 if none
     vector<int> getNSL(vector<int>& arr, int n) {
+
         vector<int> result(n);
         stack<int> st;
 
         for(int i = 0; i<n; i++) {
+
             if(st.empty()) {
                 result[i] = -1;
-            } else {
+            } 
+
+            else {
                 while(!st.empty() && arr[st.top()] > arr[i]) //strictly greater gets popped
                     st.pop();
 
@@ -29,6 +30,7 @@ public:
     //Next smaller to right (index), n if none
     vector<int> getNSR(vector<int>& arr, int n) {
         vector<int> result(n);
+
         stack<int> st;
 
         for(int i = n-1; i>=0; i--) {
@@ -39,6 +41,7 @@ public:
                     st.pop();
 
                 result[i] = st.empty() ? n : st.top();
+
             }
             st.push(i);
         }
@@ -47,6 +50,7 @@ public:
     }
 
     //Next greater to left (index), -1 if none
+
     vector<int> getNGL(vector<int>& arr, int n) {
         vector<int> result(n);
         stack<int> st;
@@ -54,7 +58,9 @@ public:
         for(int i = 0; i<n; i++) {
             if(st.empty()) {
                 result[i] = -1;
-            } else {
+            } 
+            
+            else {
                 while(!st.empty() && arr[st.top()] < arr[i]) //strictly smaller gets popped
                     st.pop();
 
@@ -69,6 +75,7 @@ public:
     //Next greater to right (index), n if none
     vector<int> getNGR(vector<int>& arr, int n) {
         vector<int> result(n);
+
         stack<int> st;
 
         for(int i = n-1; i>=0; i--) {
@@ -79,6 +86,7 @@ public:
                     st.pop();
 
                 result[i] = st.empty() ? n : st.top();
+
             }
             st.push(i);
         }
@@ -86,7 +94,8 @@ public:
         return result;
     }
 
-    //Sum of all subarray minimums (Similar : Leetcode-907 - https://www.youtube.com/watch?v=HRQB7-D2bi0)
+    //Sum of all subarray minimums
+
     long long sumSubarrayMins(vector<int>& arr, int n) {
         vector<int> NSL = getNSL(arr, n);
         vector<int> NSR = getNSR(arr, n);
@@ -95,12 +104,14 @@ public:
 
         for(int i = 0; i<n; i++) {
             long long left  = i - NSL[i];  //choices for left end
+
             long long right = NSR[i] - i;  //choices for right end
 
             sum += 1LL * arr[i] * left * right;
         }
 
         return sum;
+
     }
 
     //Sum of all subarray maximums
@@ -111,6 +122,7 @@ public:
         long long sum = 0;
 
         for(int i = 0; i<n; i++) {
+            
             long long left  = i - NGL[i];  //choices for left end
             long long right = NGR[i] - i;  //choices for right end
 
@@ -127,5 +139,3 @@ public:
         return sumSubarrayMaxs(nums, n) - sumSubarrayMins(nums, n);
     }
 };
-//     }
-// };
