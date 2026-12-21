@@ -168,6 +168,7 @@ DSA practice from leetcode
 | [1844-replace-all-digits-with-characters](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Diivyaa2163/DSALeetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2301-match-substring-after-replacement](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/2301-match-substring-after-replacement) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/3983-subsequence-after-one-replacement) |
@@ -189,6 +190,7 @@ DSA practice from leetcode
 | [0410-split-array-largest-sum](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0410-split-array-largest-sum) |
 | [0678-valid-parenthesis-string](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0678-valid-parenthesis-string) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Diivyaa2163/DSALeetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3665-twisted-mirror-path-count](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/3665-twisted-mirror-path-count) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
