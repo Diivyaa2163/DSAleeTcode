@@ -73,6 +73,7 @@ DSA practice from leetcode
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Diivyaa2163/DSALeetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Diivyaa2163/DSALeetcode/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [2965-find-missing-and-repeated-values](https://github.com/Diivyaa2163/DSALeetcode/tree/master/2965-find-missing-and-repeated-values) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Diivyaa2163/DSALeetcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 ## Two Pointers
 |  |
@@ -134,6 +135,7 @@ DSA practice from leetcode
 | [0229-majority-element-ii](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0229-majority-element-ii) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Diivyaa2163/DSALeetcode/tree/master/1552-magnetic-force-between-two-balls) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Diivyaa2163/DSALeetcode/tree/master/2333-minimum-sum-of-squared-difference) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Diivyaa2163/DSALeetcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Diivyaa2163/DSALeetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -142,6 +144,7 @@ DSA practice from leetcode
 | ------- |
 | [0169-majority-element](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0229-majority-element-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -170,6 +173,7 @@ DSA practice from leetcode
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2301-match-substring-after-replacement](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/2301-match-substring-after-replacement) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Enumeration
@@ -209,6 +213,7 @@ DSA practice from leetcode
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Diivyaa2163/DSALeetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Diivyaa2163/DSALeetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Diivyaa2163/DSALeetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Diivyaa2163/DSALeetcode/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Diivyaa2163/DSALeetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
