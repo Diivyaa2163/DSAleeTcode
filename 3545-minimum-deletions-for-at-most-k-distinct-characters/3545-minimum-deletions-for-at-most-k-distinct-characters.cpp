@@ -1,5 +1,8 @@
 class Solution {
 public:
+    // Time Complexity : O(n)
+    // Space Complexity : O(1)
+    
     int minDeletion(string s, int k) {
        vector <int> freq(26, 0);
 
