@@ -102,6 +102,7 @@ DSA practice from leetcode
 | [0066-plus-one](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0066-plus-one) |
 | [0204-count-primes](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Diivyaa2163/DSALeetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/Diivyaa2163/DSALeetcode/tree/master/2470-number-of-subarrays-with-lcm-equal-to-k) |
@@ -418,4 +419,8 @@ DSA practice from leetcode
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
