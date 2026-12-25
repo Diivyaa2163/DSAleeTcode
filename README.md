@@ -104,6 +104,7 @@ DSA practice from leetcode
 | [0258-add-digits](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0258-add-digits) |
 | [0319-bulb-switcher](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0672-bulb-switcher-ii](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/0672-bulb-switcher-ii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Diivyaa2163/DSALeetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/Diivyaa2163/DSALeetcode/tree/master/2470-number-of-subarrays-with-lcm-equal-to-k) |
 | [2544-alternating-digit-sum](https://github.com/Diivyaa2163/DSALeetcode/tree/master/2544-alternating-digit-sum) |
@@ -118,6 +119,7 @@ DSA practice from leetcode
 | ------- |
 | [0136-single-number](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0136-single-number) |
 | [0287-find-the-duplicate-number](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Diivyaa2163/DSALeetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Divide and Conquer
@@ -347,6 +349,7 @@ DSA practice from leetcode
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Pigeonhole Principle
 |  |
@@ -410,6 +413,7 @@ DSA practice from leetcode
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Li Chao Tree
 |  |
