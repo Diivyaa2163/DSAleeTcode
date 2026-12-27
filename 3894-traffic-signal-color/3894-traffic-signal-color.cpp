@@ -1,9 +1,11 @@
 class Solution {
 public:
     string trafficSignal(int timer) {
+
         // Time Complexity : O(1)
-        // Space Cmplexity : O(1)
         
+        // Space Cmplexity : O(1)
+
         if (timer == 0) {
             return "Green";
         }
