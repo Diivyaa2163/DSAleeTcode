@@ -1,6 +1,9 @@
 class Solution {
 public:
     int minLights(vector<int>& lights) {
+        // Time Complexity : O(n)
+        // Space Complexity : O(n)
+        
         int n = lights.size();
 
         vector<int> diff(n, 0);  // Initialize the difference array
