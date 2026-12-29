@@ -1,7 +1,9 @@
 class Solution {
 public:
 int memo[1 << 22];
-
+//Approach (Recursion Memoization - Bit mask DP)
+//T.C : O(2^n * (n + E)) -> worst case O(2^n * n^2), since E <= n(n-1)/2
+//S.C : O(2^n + n + E) -> O(2^n), dominated by the memo table (recursion stack is O(n))
     int solve(int mask, int n, vector<int>& indegree, unordered_map<int, vector<int>>& adj, vector<int>& score) {
         if (mask == (1 << n) - 1) 
             return 0;
