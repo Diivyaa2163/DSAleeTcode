@@ -1,6 +1,9 @@
 class Solution {
 public:
     string kthDistinct(vector<string>& arr, int k) {
+        // TC : O(n)
+        // SC : O(n)
+        
         unordered_map<string, int> mp;
 
         for (string& str : arr) {
