@@ -1,7 +1,8 @@
 #include <unordered_map>
 class Solution {
 public:
-    // HASH-MAP : TC : O(n) ; SC: O(1)
+    // Method 2: HASH-MAP :-
+    // TC : O(n) ; SC: O(1)
     vector<int> twoSum(vector<int>& nums, int target) {
     unordered_map<int, int> mp;
     int n = nums.size();
@@ -20,7 +21,7 @@ public:
     return {};
     }
 };
-    // BRUTE FORCE : TC: O(n2) ; SC : O(1)
+    // Method 1:- BRUTE FORCE : TC: O(n2) ; SC : O(1)
     // vector<int> twoSum(vector<int>& nums, int target) {
     //     int n = nums.size();
     //     int sum = 0;
