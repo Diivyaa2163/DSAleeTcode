@@ -1,27 +1,28 @@
 class Solution {
 public:
-    long long int reverse(int x) {
-        // TIME COMPLEXITY: O(logn);
-        // SPACE COMPLEXITY: O(n)
-        long long int revNum = 0;
-        while (x != 0) {
-            int dig = x % 10;
-            if (revNum > INT_MAX || revNum < INT_MIN) {
-                return 0;
-            }
-            revNum = revNum * 10 + dig;
-            x = x / 10;
-        }
-        return revNum;
-    }
-
     bool isPalindrome(int x) {
+        // TC : O(d)
+        // Space C : O(d)
+        vector<int> nums;
+        int lD = 0;
 
-        if (x<0) {
+        if (x < 0) {
             return false;
         }
 
-        int revNum = reverse(x);
-        return x == revNum;
+        while (x > 0) {
+            lD = x % 10;
+            nums.push_back(lD);
+            x = x / 10;
+        }
+
+        int n = nums.size();
+
+        for (int i = 0; i < n/2; i++) {
+            if (nums[i] != nums[n-1-i]) {
+                return false;
+            }
+        }
+        return true;
     }
 };
