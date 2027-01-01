@@ -251,6 +251,7 @@ DSA practice from leetcode
 | [0033-search-in-rotated-sorted-array](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0074-search-a-2d-matrix](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0278-first-bad-version](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0287-find-the-duplicate-number) |
 | [0410-split-array-largest-sum](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Diivyaa2163/DSALeetcode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -453,4 +454,8 @@ DSA practice from leetcode
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Diivyaa2163/DSAleeTcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
